@@ -16,10 +16,8 @@ showPagination: false
 menu: main
 ---
 
-Software & Network Engineer with strong academic record in Computer Science (Computer Systems & Networks) at Universiti Malaya. 
+Software & Network Engineer and M.Sc. Computer Science candidate at Universiti Kebangsaan Malaysia (UKM), working across full-stack engineering, 3D/GPU systems, and programmable networking (SDN).
 
-Experienced in full‑stack software development and systems engineering. Developed complex systems including a Hybrid SDN Management System using React and FastAPI, and a Lisp-like programming language interpreter implemented in C with WebAssembly support. Proficient in building responsive web applications and high‑performance system‑level software. Skilled in multiple programming languages including Python, Java, JavaScript, and C.
+Currently leading a 3-engineer team at **Leafloat Robotics**, building a multi-tenant SaaS platform for surveying-grade 3D point cloud analysis across TypeScript/WebGL, FastAPI, PostgreSQL, and CUDA. Previously built AI-based medical web apps at **CareDoct**, delivered multi-tenant environmental and geospatial platforms at **EB-Tech**, and automated data center VXLAN and OpenStack infrastructure at **IP ServerOne**.
 
-Experienced in network automation, along with hands-on configuration of Cisco and Juniper devices. Skilled in cloud technologies, with practical knowledge of Linux and Docker administration. 
-
-Seeking opportunities in Software Engineering, Network Engineering, Cloud, or DevOps roles.
+My M.Sc. thesis focuses on attack-type-aware Deep Reinforcement Learning for DDoS mitigation in OpenFlow Software-Defined Networks, and I maintain a self-hosted Linux homelab with automated bare-metal disaster recovery.

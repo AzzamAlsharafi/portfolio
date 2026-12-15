@@ -29,6 +29,7 @@
         margin-left: -58px;
         border-width: 2px;
         border-radius: 20%;
+        object-fit: contain;
     }
 
     .ml-4 {
@@ -59,6 +60,7 @@
         margin-left: -75px;
         border-width: 2px;
         border-radius: 20%;
+        object-fit: contain;
     }
 
     .sm\:ml-0 {
@@ -93,6 +95,7 @@
         margin-left: -85px;
         border-width: 2px;
         border-radius: 20%;
+        object-fit: contain;
     }
 }
 

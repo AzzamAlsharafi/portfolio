@@ -8,14 +8,14 @@
   <div class="flex flex-start">
     <img class="border-primary-500 dark:border-primary-300 bg-{{ $color }} timelineLogo" src="{{ $icon }}"/>
     <div class="block p-6 rounded-lg shadow-2xl min-w-full ml-2 sm:ml-6 mb-10 break-words">
-      <div class="flex justify-between">
+      <div class="flex justify-between items-start gap-3">
         {{ if $header }}
         <h2 class="mt-0">
           {{ $header }} 
         </h2>
         {{ end }}
         {{ if $badge }}
-        <h3 class="">
+        <h3 class="shrink-0 whitespace-nowrap mt-0">
           {{ partial "badge"  $badge}}
         </h3>
         {{ end }}
