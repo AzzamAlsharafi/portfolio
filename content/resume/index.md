@@ -23,7 +23,7 @@ Download <a href="/resume.pdf" target="_blank">PDF resume</a>.
 
 {{< timelineItem icon="leafloat.svg" header="Software Engineer" badge="2026/04 - present" subheader="Leafloat Robotics - Kuala Lumpur, Malaysia" color="white" >}}
 <ul>
-<li>Architected and built a multi-tenant SaaS platform (<strong>Sadeem</strong>) for surveying-grade <strong>3D point cloud</strong> analysis, leading a 3-engineer team.</li>
+<li>Architected and built a multi-tenant SaaS platform for surveying-grade <strong>3D point cloud</strong> analysis, leading a 3-engineer team.</li>
 <li>Engineered the <strong>WebGL</strong> 3D engine: forked Potree into a headless <strong>TypeScript</strong> package on <strong>three.js</strong>, with 20+ interactive tools including polygon cut, transform gizmo, <strong>ICP</strong> alignment, cloud-to-mesh and cloud-to-cloud comparison, leveling, and measurement.</li>
 <li>Cut processing time on 26M+ point clouds by porting operations to <strong>CUDA</strong> (<strong>CuPy</strong> RawKernels), shipping a patched <strong>GPU</strong> octree builder, and replacing <strong>laspy</strong> with a purpose-built raw <strong>LAS</strong> reader/writer.</li>
 <li>Built the <strong>drone photogrammetry</strong> pipeline, driving <strong>RealityScan</strong> over REST with checkpoint/resume across multi-hour reconstructions of 200GB captures, plus a <strong>GLB</strong> to <strong>OGC 3D Tiles</strong> tiler and a from-scratch tile streamer for browser mesh streaming.</li>
